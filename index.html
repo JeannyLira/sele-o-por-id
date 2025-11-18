@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<head>
+<body>
+        <title>Seleção por ID</title>
+    
+   
+        <!-- dentro da tag temos o que chamamos de 
+            atributos ou propriedades da tag ex: id-->
+            <p id="texto" class="teste" >Olá mundo</p>
+            <input type="text" id="valor">
+            <button id="btn">Mudar</button>
+<script>
+    const texto = document.getElementById("texto");
+    const botao = document.getElementById("btn");
+    const valor = document.getElementById("valor");
+
+    //arrow function
+    botao.onclick=() => {
+        texto.style.color = valor.value;
+    }
+</script>
+</body>
+</head>
+</html>
